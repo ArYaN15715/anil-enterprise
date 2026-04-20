@@ -1,0 +1,27 @@
+{
+  "overview": "Premium real estate website for Anil Enterprise in Vadodara. High-converting with Deep Royal Blue and Gold branding, immersive animations, 8 pre-loaded properties, and WhatsApp/Call lead capture optimized for mobile-first Indian users.",
+  "features": [
+    "8 pre-loaded property listings with tags, gallery, and EMI estimates",
+    "Immersive hero with Ken Burns effect and animated trust badges",
+    "Scroll-triggered animations for all sections (Framer Motion)",
+    "Sticky mobile bottom bar with WhatsApp and Call CTAs",
+    "Properties listing page with type and budget filters",
+    "Property detail page with gallery slider and amenities",
+    "About, Contact, and Home pages with glassmorphism design",
+    "Hindi urgency cues and social proof trust elements",
+    "SEO schema markup for RealEstateAgent and Property types",
+    "Floating WhatsApp button with pulsing glow animation"
+  ],
+  "category": "real-estate",
+  "tags": [
+    "real-estate",
+    "lead-generation",
+    "vadodara",
+    "mobile-first",
+    "premium-design",
+    "animations",
+    "whatsapp",
+    "glassmorphism"
+  ],
+  "last_updated": "2026-04-20T08:45:33.941Z"
+}

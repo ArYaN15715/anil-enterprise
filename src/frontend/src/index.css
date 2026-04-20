@@ -1,0 +1,184 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400;1,700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-display: "Playfair Display", "Fraunces";
+    --font-body: "DM Sans";
+    --font-mono: "Geist Mono";
+    --radius: 0.75rem;
+
+    --background: 0.98 0.01 0;
+    --foreground: 0.12 0.03 254;
+    --card: 0.99 0.01 0;
+    --card-foreground: 0.12 0.03 254;
+    --popover: 0.99 0.01 0;
+    --popover-foreground: 0.12 0.03 254;
+
+    --primary: 0.25 0.12 254;
+    --primary-foreground: 0.98 0.01 0;
+
+    --secondary: 0.58 0.16 62;
+    --secondary-foreground: 0.12 0.03 254;
+    --muted: 0.92 0.02 0;
+    --muted-foreground: 0.42 0.01 0;
+
+    --accent: 0.58 0.16 62;
+    --accent-foreground: 0.12 0.03 254;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.98 0.01 0;
+
+    --border: 0.94 0.01 0;
+    --input: 0.94 0.01 0;
+    --ring: 0.25 0.12 254;
+
+    --chart-1: 0.25 0.12 254;
+    --chart-2: 0.58 0.16 62;
+    --chart-3: 0.45 0.08 180;
+    --chart-4: 0.65 0.14 40;
+    --chart-5: 0.72 0.09 100;
+
+    --sidebar: 0.98 0.01 0;
+    --sidebar-foreground: 0.12 0.03 254;
+    --sidebar-primary: 0.25 0.12 254;
+    --sidebar-primary-foreground: 0.98 0.01 0;
+    --sidebar-accent: 0.58 0.16 62;
+    --sidebar-accent-foreground: 0.12 0.03 254;
+    --sidebar-border: 0.94 0.01 0;
+    --sidebar-ring: 0.25 0.12 254;
+  }
+
+  .dark {
+    --background: 0.12 0.01 254;
+    --foreground: 0.95 0.01 0;
+    --card: 0.15 0.02 254;
+    --card-foreground: 0.95 0.01 0;
+    --popover: 0.18 0.02 254;
+    --popover-foreground: 0.95 0.01 0;
+
+    --primary: 0.65 0.15 62;
+    --primary-foreground: 0.12 0.01 254;
+
+    --secondary: 0.75 0.12 62;
+    --secondary-foreground: 0.15 0.02 254;
+    --muted: 0.22 0.01 254;
+    --muted-foreground: 0.65 0.01 0;
+
+    --accent: 0.65 0.15 62;
+    --accent-foreground: 0.12 0.01 254;
+
+    --destructive: 0.65 0.19 22;
+    --destructive-foreground: 0.12 0.01 254;
+
+    --border: 0.25 0.02 254;
+    --input: 0.25 0.02 254;
+    --ring: 0.65 0.15 62;
+
+    --chart-1: 0.65 0.15 62;
+    --chart-2: 0.75 0.12 62;
+    --chart-3: 0.65 0.12 180;
+    --chart-4: 0.75 0.16 40;
+    --chart-5: 0.8 0.11 100;
+
+    --sidebar: 0.15 0.02 254;
+    --sidebar-foreground: 0.95 0.01 0;
+    --sidebar-primary: 0.65 0.15 62;
+    --sidebar-primary-foreground: 0.12 0.01 254;
+    --sidebar-accent: 0.75 0.12 62;
+    --sidebar-accent-foreground: 0.15 0.02 254;
+    --sidebar-border: 0.25 0.02 254;
+    --sidebar-ring: 0.65 0.15 62;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+}
+
+@font-face {
+  font-family: "Fraunces";
+  src: url("/assets/fonts/Fraunces.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("/assets/fonts/DMSans.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("/assets/fonts/GeistMono.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .glass-effect {
+    background: oklch(var(--card) / 0.8);
+    backdrop-filter: blur(8px);
+    border: 1px solid oklch(var(--border) / 0.2);
+  }
+
+  .glass-effect-light {
+    background: oklch(var(--background) / 0.95);
+    backdrop-filter: blur(6px);
+    border: 1px solid oklch(var(--border) / 0.15);
+  }
+
+  .shadow-soft {
+    box-shadow: 0 4px 20px oklch(var(--foreground) / 0.06);
+  }
+
+  .shadow-elevated {
+    box-shadow: 0 12px 32px oklch(var(--foreground) / 0.1);
+  }
+
+  .shadow-subtle {
+    box-shadow: 0 2px 8px oklch(var(--foreground) / 0.04);
+  }
+
+  .text-accent-gold {
+    color: oklch(var(--secondary));
+  }
+
+  .text-gold-gradient {
+    background: linear-gradient(
+      135deg,
+      oklch(var(--secondary)) 0%,
+      oklch(0.72 0.18 68) 50%,
+      oklch(var(--secondary)) 100%
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: none;
+  }
+
+  .hero-divider-gold {
+    display: block;
+    width: 60px;
+    height: 2px;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      oklch(var(--secondary)),
+      transparent
+    );
+    margin: 0 auto;
+  }
+}

@@ -1,0 +1,25 @@
+type Property = 
+ record {
+   amenities: vec text;
+   bhk: text;
+   description: text;
+   emiPerMonth: nat;
+   galleryImages: vec text;
+   heroImage: text;
+   id: nat;
+   isFeatured: bool;
+   location: text;
+   price: nat;
+   priceDisplay: text;
+   propertyType: text;
+   sqft: nat;
+   tags: vec text;
+   title: text;
+   unitsLeft: nat;
+   viewingCount: nat;
+ };
+service : {
+  getAllProperties: () -> (vec Property) query;
+  getFeaturedProperties: () -> (vec Property) query;
+  getPropertyById: (id: nat) -> (opt Property) query;
+}
